@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Surface AR</title>
+  <link rel="stylesheet" href="../css/ar.css" />
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+  <script type="module" src="../js/surface.js"></script>
+</head>
+<body>
+  <div class="hud"><b id="title">지면(서피스) AR</b><span id="msg">Enter AR 후, 바닥을 비추고 화면을 탭해 배치하세요.</span></div>
+
+  <a-scene webxr="optionalFeatures: hit-test;"
+           ar-hit-test="target:#placeable;"
+           vr-mode-ui="enabled:true">
+
+    <a-entity id="placeable" gltf-model="../assets/models/demo.glb"
+              visible="false" scale="0.5 0.5 0.5"></a-entity>
+  </a-scene>
+</body>
+</html>

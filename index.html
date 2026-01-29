@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>POI 기반 AR 시작 템플릿</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <h2>공원 AR 체험(POI 해금)</h2>
+
+  <div class="warn small">
+    • 위치 권한이 필요합니다.  HTTPS 배포를 권장
+  </div>
+
+  <div class="card">
+    <h3>상태</h3>
+    <div id="secure" class="small"></div>
+    <div id="status" class="small">대기 중</div>
+    <div class="row">
+      <button id="btnStart">위치 측정 시작</button>
+      <button id="btnStop" class="secondary" disabled>중지</button>
+    </div>
+    <pre id="posOut">-</pre>
+  </div>
+
+  <div class="card">
+    <h3>체험 지점(POI)</h3>
+    <div id="poiList"></div>
+  </div>
+</body>
+</html>

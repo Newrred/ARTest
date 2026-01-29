@@ -1,0 +1,16 @@
+html, body { margin:0; height:100%; overflow:hidden; font-family: system-ui, -apple-system, sans-serif; }
+
+.hud {
+  position: fixed;
+  left: 12px;
+  top: 12px;
+  z-index: 9999;
+  background: rgba(0,0,0,.55);
+  color:#fff;
+  padding:10px 12px;
+  border-radius: 12px;
+  max-width: calc(100vw - 24px);
+  font-size: 14px;
+}
+
+.hud b { display:block; margin-bottom:4px; }

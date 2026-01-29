@@ -1,0 +1,5 @@
+[
+  { "id": "playground", "name": "aa", "lat": 37.501862, "lng": 127.0414, "radius_m": 60, "mode": "image" },
+  { "id": "restroom",   "name": "aaa", "lat": 37.501862, "lng": 127.0414, "radius_m": 60, "mode": "marker" },
+  { "id": "plaza",      "name": "aaaa",   "lat": 37.501862, "lng": 127.0414, "radius_m": 80, "mode": "surface" }
+]
